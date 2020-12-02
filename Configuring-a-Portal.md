@@ -9,3 +9,6 @@ Before right-clicking:
 ![Empty Existing World Control](https://github.com/mrp-v2/VersatilePortals/blob/master/wikicontent/empty-world-control.png?raw=true)
 After right-clicking:
 ![Existing World Control](https://github.com/mrp-v2/VersatilePortals/blob/master/wikicontent/existing-world-control.png?raw=true)
+
+Existing World Control items can be crafted back into Empty Existing World Control items:
+![Craft Existing World Control item into Empty Existing World Control item](https://github.com/mrp-v2/VersatilePortals/blob/master/wikicontent/craft-existing-to-empty.png?raw=true)
