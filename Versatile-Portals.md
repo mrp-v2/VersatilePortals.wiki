@@ -1,1 +1,2 @@
 This mod adds a new portal that behaves similarly to a nether portal, but can teleport to any dimension!
+Portals use the same logic as vanilla to find a portal to teleport to, and maintain entity velocity the same way as vanilla nether portals. It's basically a nether portal that can be colored and can teleport to any dimension.
