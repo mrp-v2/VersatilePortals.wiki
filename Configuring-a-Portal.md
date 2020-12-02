@@ -3,6 +3,8 @@ To change the color, simply right click on a Portal Controller to open the GUI, 
 ![Portal Controller GUI](https://github.com/mrp-v2/VersatilePortals/blob/master/wikicontent/controller-gui.png?raw=true)
 A light blue portal:
 ![Colored Portal](https://github.com/mrp-v2/VersatilePortals/blob/master/wikicontent/colored-portal.png?raw=true)
+The only blocks that are colored by the portal controller are the blocks that are part of the frame.
+![Colored Portal With Extra Blocks](https://github.com/mrp-v2/VersatilePortals/blob/master/wikicontent/color-extent.png?raw=true)
 
 To configure which dimension the portal teleports to, an Empty Existing World Control item is needed. These are obtained by right-clicking with an Empty Existing World Control item in the dimension you want to teleport to. The item will take the name of that dimension, and will be assigned a color generated from the dimension id. Existing World Control items that are from the same dimension will have the same color.
 Before right-clicking:
